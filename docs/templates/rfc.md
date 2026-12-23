@@ -1,52 +1,52 @@
 # RFC: <Title>
 
-- **Author:** <name>
-- **Approvers:** <names>
+- **Owner:** <name>
+- **Deciders:** <names>
 - **Status:** Draft | In review | Accepted | Rejected | Implemented | Superseded
-- **Decision deadline:** YYYY-MM-DD
-- **PRD:** <link> (required reading before this RFC), or "None: stand-alone RFC"
+- **Decide by:** YYYY-MM-DD
+- **PRD:** <link>, or "None"
 
-How we will build it. Include the minimum detail needed to understand the core architecture and to estimate the work with reasonable confidence, and no more. See [`../reference/proposals.md`](../reference/proposals.md).
+Explain how the change works and why this way is best. The outline is adapted from the [Rust RFC template](https://github.com/rust-lang/rfcs/blob/master/0000-template.md). Guidance: [`../reference/proposals.md`](../reference/proposals.md).
 
-## Problem Statement
+## Summary
 
-With a PRD: one sentence and a link. Do not repeat the PRD. Stand-alone: the full problem and its evidence.
+One paragraph that a busy reviewer could act on.
 
-### Complicating Factors
+## Motivation
 
-Technical constraints: existing contracts, data volume, compatibility windows, dependencies.
+The situation today and why it needs to change. If a PRD covers this, link it and move on.
 
-## Out of Scope
+## Guide
 
-## Definitions
+Teach the change to a teammate as if it already shipped. Use examples: a call, a command, a screen.
 
-## Requirements
+## Reference
 
-Requirements follow RFC 2119 and the traits in [`../reference/proposals.md`](../reference/proposals.md#writing-requirements). Reuse PRD requirement IDs where they apply.
+The precise version: interfaces, data, failure cases and how it fits the existing system. List requirements by ID, reusing the PRD's where they apply. See [Writing Requirements](../reference/proposals.md#writing-requirements).
 
-### General
+## Compatibility
 
-- **REQ-001:** <The system MUST ...>
+Each public interface that changes, its SemVer impact, and how existing callers move over ([`../reference/schema-evolution.md`](../reference/schema-evolution.md)).
 
-## Proposal
+## Delivery Plan
 
-### Overview
+The order of work. Each row becomes a stack of pull requests.
 
-The approach: components, data flow, and the interfaces between them.
+| Step | Result | Needs | Done when | Median estimate |
+| ---- | ------ | ----- | --------- | --------------- |
 
-### Interfaces and Versioning
+## Drawbacks
 
-Every public interface added or changed, and its SemVer impact. Breaking changes follow Expand, Migrate, Contract ([`../reference/schema-evolution.md`](../reference/schema-evolution.md)).
+The best case against doing this.
 
-### Implementation Plan
+## Alternatives
 
-Work packages in dependency order, each with a completion check. This table becomes the PR stacks.
+Other designs, including doing nothing, and what made you choose this one.
 
-| Work package | Delivers | Depends on | Completion check | Estimate (median) |
-| ------------ | -------- | ---------- | ---------------- | ----------------- |
+## Prior Art
 
-## Alternatives Considered
+How others solved the same problem, and what you took from them.
 
-## Open Questions
+## Undecided
 
-Each with an owner and the default we take if it stays open.
+Questions still open. Give each an owner and the choice you will make if nobody answers.
