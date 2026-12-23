@@ -20,7 +20,7 @@ Background a reviewer needs. Link related docs and ADRs.
 
 ## Requirements
 
-Use [RFC 2119](https://www.rfc-editor.org/rfc/rfc2119) language: MUST, SHOULD, MAY. Give each requirement a permanent ID (`REQ-001`) and check it against the traits in [`../reference/proposals.md`](../reference/proposals.md#writing-requirements).
+Use [RFC 2119](https://www.rfc-editor.org/rfc/rfc2119) language: MUST, SHOULD, MAY. Give each requirement a permanent ID (`REQ-001`) and check it against the questions in [`../reference/proposals.md`](../reference/proposals.md#writing-requirements).
 
 ## Design
 

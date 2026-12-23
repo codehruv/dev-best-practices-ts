@@ -21,7 +21,7 @@ Every term with a specific meaning. Use them consistently below.
 
 ## Requirements
 
-Keywords follow [RFC 2119](https://www.rfc-editor.org/rfc/rfc2119) and [RFC 8174](https://www.rfc-editor.org/rfc/rfc8174). Each requirement is atomic, implementation-free, verifiable, and at most 50 words. IDs are permanent: never renumber, and mark a dropped requirement `Withdrawn` instead of deleting it.
+Keywords follow [RFC 2119](https://www.rfc-editor.org/rfc/rfc2119) and [RFC 8174](https://www.rfc-editor.org/rfc/rfc8174). Each requirement makes one promise, can be checked, and leaves the implementation open. IDs are permanent: never renumber, and mark a dropped requirement `Withdrawn` instead of deleting it.
 
 | ID      | Requirement                                   | Priority |
 | ------- | --------------------------------------------- | -------- |

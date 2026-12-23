@@ -1,51 +1,47 @@
 # PRD: <Title>
 
-- **Author:** <name>
-- **Approvers:** <names>
+- **Owner:** <name>
+- **Deciders:** <names>
 - **Status:** Draft | In review | Accepted | Rejected | Implemented | Superseded
-- **Decision deadline:** YYYY-MM-DD
-- **RFCs:** <links to the paired RFCs>
+- **Decide by:** YYYY-MM-DD
+- **Related RFCs:** <links>
 
-What we are building and why, from the user's perspective. Every item here could appear in the product documentation, or supports deciding what does. Describe no implementation. See [`../reference/proposals.md`](../reference/proposals.md).
+Describe the change as the people using it will see it. Leave the engineering for the RFC. Guidance: [`../reference/proposals.md`](../reference/proposals.md).
 
-## Problem Statement
+## Announcement
 
-Who has the problem, what it costs them today, and the evidence (feedback, data, incidents).
+Write the release note first: two or three sentences a user would understand. If it isn't worth announcing, question the project.
 
-### User Stories / User Journeys
+## Who It Is For
 
-- As a <user>, I want <capability>, so that <outcome>.
+The people affected, what they do today instead, and what that costs them.
 
-### Complicating Factors
+## Evidence
 
-Constraints that make the problem harder: compatibility, compliance, existing behavior users depend on.
+What you saw or measured, with links and dates. Mark guesses as guesses.
 
-## Out of Scope
+## Appetite
 
-What this PRD deliberately does not address.
+How much time this is worth. If the work grows past that, cut scope or stop.
 
-## Definitions
+## Scenarios
 
-Terms used with a specific meaning in this document.
+Walk through the most important uses from start to finish, including one where something goes wrong.
+
+## Boundaries
+
+What this leaves out, and the existing behavior it must not break.
 
 ## Requirements
 
-Requirements follow RFC 2119 and the traits in [`../reference/proposals.md`](../reference/proposals.md#writing-requirements).
+Number each one and keep the number for good. See [Writing Requirements](../reference/proposals.md#writing-requirements).
 
-### General
+- **REQ-001:** <The product MUST ...>
 
-- **REQ-001:** <The system MUST ...>
+## Signals
 
-## Success Metrics
+How you will tell within a set time whether it worked, and what result would make you undo it.
 
-How we will know this worked after launch. Each metric names a measurement and a target.
+## Undecided
 
-## Proposal
-
-### Overview
-
-The proposed solution as the user experiences it: workflows, surfaces, and the behavior they see.
-
-## Open Questions
-
-Unresolved product decisions, each with an owner.
+Questions still open. Give each an owner and the choice you will make if nobody answers.
